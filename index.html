@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Resume Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🤖 AI Resume Checker</h1>
+    <p>Check how ATS-friendly your resume is</p>
+
+    <input type="file" id="resume">
+    <button onclick="analyze()">Analyze Resume</button>
+
+    <div class="result">
+      <h2>ATS Score</h2>
+      <div class="circle">
+        <span id="score">0%</span>
+      </div>
+
+      <h3>Suggestions</h3>
+      <ul id="tips"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
